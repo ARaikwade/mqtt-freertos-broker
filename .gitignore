@@ -1,0 +1,114 @@
+# =============================================================================
+# Build output
+# =============================================================================
+build/
+out/
+cmake-build-*/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.axf
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+
+# =============================================================================
+# Compiled object files and static libraries
+# =============================================================================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.d
+
+# =============================================================================
+# IDE and editor files
+# =============================================================================
+
+# VS Code
+.vscode/
+!.vscode/extensions.json   # keep recommended extensions list if present
+
+# CLion / JetBrains
+.idea/
+*.iml
+cmake-build-debug/
+cmake-build-release/
+
+# Eclipse CDT
+.cproject
+.project
+.settings/
+
+# Keil MDK
+*.uvprojx
+*.uvoptx
+*.uvguix
+*.scvd
+RTE/
+
+# IAR Embedded Workbench
+*.ewp
+*.eww
+*.ewt
+*.ewd
+*.dep
+Debug/
+Release/
+
+# STM32CubeIDE / STM32CubeMX
+*.ioc
+STM32CubeIDE/
+
+# =============================================================================
+# Toolchain / compiler artifacts
+# =============================================================================
+*.su          # GCC stack usage files
+*.dsu
+*.ld.bak
+*.map.bak
+
+# =============================================================================
+# Third-party dependencies
+# Place your FreeRTOS / lwIP / FreeRTOS+TCP sources here; they are
+# fetched externally and should not be committed to this repo.
+# =============================================================================
+third_party/
+
+# =============================================================================
+# OS-specific
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# =============================================================================
+# Logs and test output
+# =============================================================================
+*.log
+Testing/
+test_results/
+coverage/
+*.gcno
+*.gcda
+*.gcov
